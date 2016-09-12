@@ -1,4 +1,4 @@
-Welcome to the slackpkg-notifier-extended wiki!
+Welcome to the slackpkg notifier - extended wiki!
 
 This is modified and extended version of https://github.com/guax/slackpkg-notifier
 
